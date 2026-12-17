@@ -63,6 +63,12 @@ npm -v # Should print "11.21.3".
 Prima di avviare il software è necessario installare tutte le dipendenze, questo procedimento viene di molto semplificato grazie a un singolo comando di `npm`.  
 Basta aprire il terminale all'interno sia della cartella `/backend` che `/frontend` e usare il comando `npm ci`.
 
+## Popolare il file `.env`
+
+All'interno della cartella `/backend` è presente un file `.env.example`, è importante rinominarlo in `.env` per farlo riconoscere dal software.  
+Avviare il backend senza aver impostato sia `JWT_SECRET` che `DRAWING_SECRET` comporterà degli errori più avanti (autenticazione e logica degli sketch non funzionante), per questo c'è bisogno di inserire dei valori.  
+Sono vivamente consigliate stringhe di 128 bit, ma una lunghezza qualsiasi andrà bene.
+
 ## Avviare il software
 
 Per avviare il software bisogna avere due terminali distinti contemporaneamente, uno per il frontend e uno per il backend.
